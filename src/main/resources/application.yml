@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/sub_player
+    username: sub_player_app
+    password: change_me
+  jpa:
+    hibernate:
+      # 'validate' checks your entities match the schema you loaded manually,
+      # without letting Hibernate modify the DB. Good discipline early on.
+      ddl-auto: validate
+    properties:
+      hibernate:
+        format_sql: true
+    show-sql: true
